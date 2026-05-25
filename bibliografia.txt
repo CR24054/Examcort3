@@ -1,0 +1,12 @@
+modulos que use:
+cmath (complex math): lo use en el metodo de muller para manejar raices cuadradas de numeros negativos.
+Link; https://docs.python.org/3/library/cmath.html
+csv: lo use para guardar los resultados y las iteraciones a un archivo en formato csv.
+Link: https://docs.python.org/3/library/csv.html
+
+librerias que instale usando pip:
+matplotlib: la use para graficar los resultados de las regresiones, polinomios e interpolaciones.
+Link: https://matplotlib.org/stable/contents.html
+
+numpy: la use en conjunto con matplotlib para crear rangos de datos secuenciales suaves (linspace) para trazar lineas curvas de funciones.
+Link: https://numpy.org/doc/stable/
